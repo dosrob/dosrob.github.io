@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医生护士夜班_夜班医护真实记录_医疗行业观察_医影官方</title>
+<meta name="description" content="医影官方网站，聚焦医生与护士夜班题材的原创高清视频平台，记录夜班医护真实工作状态，提供专业正版的医疗行业观察与人文影像内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312304a'/%3E%3Cpath d='M32 14v36M14 32h36' stroke='%235fe3b0' stroke-width='9' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d1b26;
+  --deep:#12304a;
+  --deep2:#1b3f5f;
+  --accent:#5fe3b0;
+  --accent2:#2fb98a;
+  --sky:#dfeaf3;
+  --paper:#f4f8fb;
+  --line:#c9dae6;
+  --muted:#5a7284;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,48,74,.10);
+  --sticky:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--deep);text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.35;letter-spacing:.2px}
+p{margin:0}
+
+/* ============ 公告条 + 页头 ============ */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--deep) 0%,var(--deep2) 60%,#1f5476 100%);
+  color:#eaf6ff;
+  font-size:13.5px;
+  border-bottom:1px solid rgba(95,227,176,.25);
+}
+.notice .wrap{display:flex;align-items:center;gap:14px;padding:8px 0;overflow:hidden}
+.notice-tag{
+  flex:none;background:var(--accent);color:#07231a;font-weight:700;
+  padding:2px 9px;border-radius:6px;font-size:12px;letter-spacing:1px;
+}
+.notice-track{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-track b{color:var(--accent);font-weight:600}
+.notice-time{flex:none;color:#9fc4dd;font-size:12px}
+@media(max-width:640px){.notice-time{display:none}}
+
+header.site-head{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:22px;padding:14px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.5px;color:var(--deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(145deg,var(--deep),var(--deep2));
+  display:grid;place-items:center;box-shadow:0 6px 16px rgba(18,48,74,.28);
+}
+.logo-mark svg{width:20px;height:20px}
+.logo small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:2px}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:14.5px;color:var(--deep);
+  transition:.2s;
+}
+nav.main-nav a:hover{background:var(--sky);color:var(--deep2)}
+.head-actions{display:flex;align-items:center;gap:10px}
+.nav-toggle{
+  display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--white);flex-direction:column;justify-content:center;align-items:center;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+.search-box{
+  display:flex;align-items:center;gap:6px;background:var(--paper);
+  border:1px solid var(--line);border-radius:10px;padding:6px 8px 6px 12px;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:14px;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--deep);color:#fff;border-radius:7px;padding:5px 11px;font-size:13px;
+}
+.search-hint{font-size:12.5px;color:var(--accent2);min-height:0;padding:0 0 6px}
+.search-hint:empty{display:none}
+
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:10px;padding:10px 18px;
+  font-size:14.5px;font-weight:600;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#062a1f;box-shadow:0 8px 20px rgba(95,227,176,.35)}
+.btn-primary:hover{background:#7befc3;transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-line{background:var(--white);border-color:var(--line);color:var(--deep)}
+.btn-line:hover{border-color:var(--accent2);color:var(--accent2)}
+
+@media(max-width:900px){
+  nav.main-nav{
+    display:none;order:5;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:10px;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  .nav-toggle{display:flex}
+  .head-actions{margin-left:auto}
+  .search-box input{width:110px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice" role="region" aria-label="站点公告">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <span class="notice-track" id="noticeTrack">
+        <b>新增</b>《凌晨三点的急诊走廊》第 4 集上线 · <b>专题</b>「夜班十二小时」开放报名 · <b>更新</b> 创作者后台支持 4K 高清上传与批量下载
+      </span>
+      <span class="notice-time">2026.12.01 更新</span>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="#top" aria-label="医影官方网站首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 4v16M4 12h16" stroke="#5fe3b0" stroke-width="3.4" stroke-linecap="round"/></svg>
+        </span>
+        <span>医影 YIYING<small>医学人文影像官网</small></span>
+      </a>
+      <div class="head-actions">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索夜班题材视频" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#hero">品牌首屏</a></li>
+          <li><a href="#featured">焦点内容</a></li>
+          <li><a href="#topic">专题企划</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#voices">用户评价</a></li>
+          <li><a href="#insight">关键词解析</a></li>
+          <li><a href="#help">帮助与投稿</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ================= S2 首屏 ================= -->
+  <section id="hero" aria-labelledby="heroTitle" style="padding:0 0 0 0;">
+    <div class="wrap" style="padding:36px 0 12px;">
+      <div class="search-hint" id="searchHint" aria-live="polite"></div>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">医影 · 官方网站 · 医学人文影像平台</span>
+        <h1 id="heroTitle">医生和护士夜班</h1>
+        <p class="hero-lead">
+          以原创、正版、高清的影像记录，还原夜班医护在走廊、护理站与抢救室之间的真实十二小时。
+          作为深耕医疗人文垂直领域的品牌，医影持续运营内容生态，为创作者与观众搭建值得信赖的观察窗口。
+        </p>
+        <p class="hero-intro">
+          医影是专注于医疗行业影像叙事的企业级内容平台，官网汇集夜班纪事、护理经验分享、人物访谈与行业观察。
+          我们坚持用户至上与工匠精神，用专业摄制团队陪伴一线医护成长，让真实、温暖的记录拥有持续的影响力与社会责任表达。
+        </p>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="1860">0</b><span>原创夜班影像作品</span></div>
+          <div class="stat"><b data-count="412">0</b><span>认证医护创作者</span></div>
+          <div class="stat"><b data-count="9200000">0</b><span>年度播放量（次）</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">观看焦点内容</a>
+          <a class="btn btn-line" href="#topic">进入夜班专题</a>
+          <button class="btn btn-line" type="button" id="openSubmit1">投稿报名</button>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 560'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d1b26'/%3E%3Cstop offset='.55' stop-color='%2312304a'/%3E%3Cstop offset='1' stop-color='%231b3f5f'/%3E%3C/linearGradient%3E%3ClinearGradient id='glow' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%235fe3b0' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%235fe3b0' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='560' fill='url(%23bg)'/%3E%3Ccircle cx='620' cy='120' r='150' fill='url(%23glow)'/%3E%3Cpath d='M0 400h800v160H0z' fill='%230a1520' opacity='.7'/%3E%3Cg stroke='%233c6c8f' stroke-width='2' opacity='.65'%3E%3Cpath d='M120 400V210h180v190M480 400V160h190v240'/%3E%3Cpath d='M120 260h180M480 230h190M480 300h190'/%3E%3C/g%3E%3Cg fill='%235fe3b0' opacity='.85'%3E%3Crect x='150' y='286' width='34' height='8' rx='4'/%3E%3Crect x='520' y='250' width='60' height='8' rx='4'/%3E%3Crect x='520' y='320' width='40' height='8' rx='4'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='360' cy='330' r='30' fill='%23dfeaf3'/%3E%3Crect x='330' y='362' width='60' height='94' rx='28' fill='%23dfeaf3'/%3E%3Crect x='316' y='386' width='16' height='70' rx='8' fill='%23dfeaf3'/%3E%3Crect x='388' y='386' width='16' height='70' rx='8' fill='%23dfeaf3'/%3E%3Ccircle cx='360' cy='306' r='10' fill='%235fe3b0'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='470' cy='352' r='24' fill='%23b8d4e6'/%3E%3Crect x='446' y='378' width='48' height='76' rx='24' fill='%23b8d4e6'/%3E%3C/g%3E%3Cg fill='%23ffd479'%3E%3Ccircle cx='690' cy='52' r='3'/%3E%3Ccircle cx='640' cy='84' r='2.4'/%3E%3Ccircle cx='730' cy='98' r='2'/%3E%3Ccircle cx='80' cy='70' r='2.6'/%3E%3Ccircle cx='140' cy='110' r='2'/%3E%3C/g%3E%3Cg stroke='%235fe3b0' stroke-width='3' fill='none' opacity='.8'%3E%3Cpath d='M40 500h120v-40'/%3E%3Cpath d='M760 500H640v-40'/%3E%3C/g%3E%3Ctext x='48' y='72' fill='%237fb2cf' font-family='sans-serif' font-size='19' letter-spacing='3'%3ENIGHT SHIFT · 00:00—08:00%3C/text%3E%3C/svg%3E"
+          alt="夜班护士与医生在昏暗走廊交接班的医影原创主视觉插画" width="800" height="560" loading="eager">
+        <figcaption class="hero-cap">
+          <span>原创 · 正版 · 高清</span>
+          <span>《夜班十二小时》官方主视觉</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= S3 焦点内容 ================= -->
+  <section id="featured" class="section" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">焦点推荐</span>
+          <h2 id="featTitle">夜班题材精品内容 · 高清首播</h2>
+        </div>
+        <p class="sec-note">医影官网精选夜班医护影像，专业摄制与一线自述并行，呈现真实的医院夜间切面。</p>
+      </div>
+
+      <div class="feat-grid">
+        <article class="feat-main card">
+          <div class="cover">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b3f5f'/%3E%3Cstop offset='1' stop-color='%230a1520'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23a)'/%3E%3Cg stroke='%235f8fb0' stroke-width='1.6' opacity='.5'%3E%3Cpath d='M0 300h720M120 300V150h150v150M420 300V190h180v110'/%3E%3Cpath d='M0 340h720'/%3E%3C/g%3E%3Crect x='470' y='215' width='80' height='52' rx='6' fill='%235fe3b0' opacity='.9'/%3E%3Cpath d='M492 241h36M510 223v36' stroke='%230a1520' stroke-width='6' stroke-linecap='round'/%3E%3Cg fill='%23dfeaf3'%3E%3Ccircle cx='300' cy='200' r='22'/%3E%3Crect x='276' y='226' width='48' height='74' rx='22'/%3E%3Ccircle cx='380' cy='216' r='18'/%3E%3Crect x='360' y='238' width='40' height='62' rx='18' fill='%23b8d4e6'/%3E%3C/g%3E%3Ccircle cx='600' cy='90' r='46' fill='%23ffd479' opacity='.16'/%3E%3Ctext x='36' y='60' fill='%237fb2cf' font-family='sans-serif' font-size='17' letter-spacing='2'%3EEP.04 · 抢救室外的方向盘%3C/text%3E%3C/svg%3E"
+              alt="抢救室外医护交接时急救车方向盘的夜班纪实封面" width="720" height="405">
+            <span class="play-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M8 5l11 7-11 7V5z" fill="#062a1f"/></svg>
+            </span>
+            <span class="dur">18:42</span>
+          </div>
+          <div class="card-body">
+            <div class="tags"><span>急诊纪实</span><span>人物访谈</span><span>高清</span></div>
+            <h3>《凌晨三点的急诊走廊》第 4 集：抢救室外的方向盘</h3>
+            <p>跟拍一位急诊夜班医生与两位轮转护士的完整班次，从 23:00 交班到清晨查房，记录四次抢救之间短暂的走廊对话与轮岗间隙。</p>
+            <div class="meta-row">
+              <span>创作者 · 夜航记录者</span>
+              <span>播放 86.4 万</span>
+              <span>收藏 2.1 万</span>
+            </div>
+            <div class="op-row">
+              <button class="op-btn like-btn" type="button" data-count="12840"><span class="ico">♥</span><span class="num">12,840</span></button>
+              <button class="op-btn fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span>收藏</span></button>
+              <button class="op-btn copy-btn" type="button" data-title="凌晨三点的急诊走廊 第4集">复制链接</button>
+              <button class="op-btn cmt-btn" type="button" data-target="c1">查看评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="feat-side">
+          <article class="mini-card card">
+            <div class="mini-thumb">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23dfeaf3'/%3E%3Crect x='0' y='120' width='320' height='60' fill='%235f8fb0' opacity='.35'/%3E%3Cg fill='%2312304a' opacity='.85'%3E%3Ccircle cx='120' cy='74' r='16'/%3E%3Crect x='102' y='92' width='36' height='50' rx='16'/%3E%3Ccircle cx='188' cy='82' r='13'/%3E%3Crect x='172' y='96' width='32' height='46' rx='14' fill='%231b3f5f'/%3E%3C/g%3E%3Cg stroke='%232fb98a' stroke-width='3' fill='none'%3E%3Cpath d='M250 44v24M238 56h24'/%3E%3C/g%3E%3Ctext x='16' y='28' fill='%2312304a' font-family='sans-serif' font-size='13' letter-spacing='1'%3ENURSE STATION%3C/text%3E%3C/svg%3E"
+                alt="护理站夜班护士核对医嘱的插画缩略图" width="320" height="180">
+            </div>
+            <div>
+              <h3>护理站的第七杯水</h3>
+              <p>一位外科护士的夜班手记：巡视、换液、安抚，十二小时内与三十七位病人的对话。</p>
+              <div class="meta-row"><span>护理纪实</span><span>播放 42.7 万</span></div>
+            </div>
+          </article>
+
+          <article class="mini-card card">
+            <div class="mini-thumb">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%230a1520'/%3E%3Ccircle cx='250' cy='48' r='26' fill='%23ffd479' opacity='.28'/%3E%3Cpath d='M0 140h320' stroke='%235f8fb0' stroke-width='2' opacity='.6'/%3E%3Cg fill='%235fe3b0' opacity='.9'%3E%3Crect x='60' y='96' width='10' height='44' rx='4'/%3E%3Crect x='80' y='78' width='10' height='62' rx='4'/%3E%3Crect x='100' y='110' width='10' height='30' rx='4'/%3E%3C/g%3E%3Cg stroke='%23b8d4e6' stroke-width='2.4' fill='none'%3E%3Cpath d='M150 132c22-30 34-4 52-24s30 6 48-18'/%3E%3C/g%3E%3Ctext x='16' y='28' fill='%237fb2cf' font-family='sans-serif' font-size='13' letter-spacing='1'%3EVITALS 02:40%3C/text%3E%3C/svg%3E"
+                alt="夜间监护仪生命体征波形可视化缩略图" width="320" height="180">
+            </div>
+            <div>
+              <h3>监护仪亮了三次红灯</h3>
+              <p>ICU 夜班护士讲述如何在高频报警中判断真假风险，附排班表与交接清单模板下载。</p>
+              <div class="meta-row"><span>经验分享</span><span>播放 68.9 万</span></div>
+            </div>
+          </article>
+
+          <article class="mini-card card">
+            <div class="mini-thumb">
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f0e6d8'/%3E%3Cg fill='%23c98f4e' opacity='.5'%3E%3Crect x='24' y='30' width='272' height='120' rx='10'/%3E%3C/g%3E%3Cg fill='%2312304a'%3E%3Crect x='48' y='58' width='90' height='8' rx='4'/%3E%3Crect x='48' y='78' width='150' height='8' rx='4'/%3E%3Crect x='48' y='98' width='120' height='8' rx='4'/%3E%3C/g%3E%3Cg fill='%235fe3b0'%3E%3Ccircle cx='250' cy='96' r='26'/%3E%3C/g%3E%3Cpath d='M238 96l9 9 16-19' stroke='%230a1520' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+                alt="夜班交接单模板与勾选清单示意图" width="320" height="180">
+            </div>
+            <div>
+              <h3>交班前的十五分钟</h3>
+              <p>从口头交接到电子病历核对，规范流程如何减少夜班信息遗漏，可下载官方清单。</p>
+              <div class="meta-row"><span>实用技巧</span><span>播放 55.2 万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <h3 class="list-title">更多夜班视频条目</h3>
+      <ul class="video-list">
+        <li class="video-item">
+          <div class="v-index">01</div>
+          <div class="v-body">
+            <h4>夜班第一小时的巡房路线图</h4>
+            <p>护理团队用镜头展示巡房顺序与风险点标记方法，适合新入职医护参考。</p>
+            <div class="v-tags"><span>#夜班攻略</span><span>#护理经验</span><span>作者：白衣小满</span></div>
+          </div>
+          <div class="v-side">
+            <span class="v-num">播放 31.6 万</span>
+            <button class="op-btn like-btn" type="button" data-count="4820"><span class="ico">♥</span><span class="num">4,820</span></button>
+          </div>
+        </li>
+        <li class="video-item">
+          <div class="v-index">02</div>
+          <div class="v-body">
+            <h4>医生值班室的二十种睡姿</h4>
+            <p>轻松视角下的真实夜班：如何在十五分钟间隙完成一次有效休息。</p>
+            <div class="v-tags"><span>#日常记录</span><span>#职场真相</span><span>作者：值班老陈</span></div>
+          </div>
+          <div class="v-side">
+            <span class="v-num">播放 47.3 万</span>
+            <button class="op-btn like-btn" type="button" data-count="6930"><span class="ico">♥</span><span class="num">6,930</span></button>
+          </div>
+        </li>
+        <li class="video-item">
+          <div class="v-index">03</div>
+          <div class="v-body">
+            <h4>护士长访谈：如何带一支夜班队伍</h4>
+            <p>从排班公平到情绪支持，二十年护理管理者谈团队稳定与成长。</p>
+            <div class="v-tags"><span>#人物访谈</span><span>#行业观察</span><span>作者：医影访谈组</span></div>
+          </div>
+          <div class="v-side">
+            <span class="v-num">播放 24.8 万</span>
+            <button class="op-btn like-btn" type="button" data-count="3510"><span class="ico">♥</span><span class="num">3,510</span></button>
+          </div>
+        </li>
+        <li class="video-item">
+          <div class="v-index">04</div>
+          <div class="v-body">
+            <h4>凌晨四点的食堂与一碗热汤面</h4>
+            <p>记录夜班医护的补给时刻，食堂阿姨记得每个人的口味。</p>
+            <div class="v-tags"><span>#治愈影像</span><span>#在地生活</span><span>作者：慢镜头阿岚</span></div>
+          </div>
+          <div class="v-side">
+            <span class="v-num">播放 39.1 万</span>
+            <button class="op-btn like-btn" type="button" data-count="5210"><span class="ico">♥</span><span class="num">5,210</span></button>
+          </div>
+        </li>
+        <li class="video-item">
+          <div class="v-index">05</div>
+          <div class="v-body">
+            <h4>夜班后的补觉科学指南</h4>
+            <p>睡眠科医生讲解轮班倒时差策略，光暗调节与进食时间的具体方案。</p>
+            <div class="v-tags"><span>#知识科普</span><span>#健康运动</span><span>作者：睡眠笔记</span></div>
+          </div>
+          <div class="v-side">
+            <span class="v-num">播放 62.5 万</span>
+            <button class="op-btn like-btn" type="button" data-count="8940"><span class="ico">♥</span><span class="num">8,940</span></button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= M4 专题企划 ================= -->
+  <section id="topic" class="section alt" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">专题企划</span>
+          <h2 id="topicTitle">夜班十二小时 · 官方专题矩阵</h2>
+        </div>
+        <p class="sec-note">围绕医生和护士夜班主题，医影持续运营三组专题，覆盖纪实、技能与人文访谈。</p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card card">
+          <h3>专题一 · 走廊里的十二小时</h3>
+          <p class="topic-desc">跟拍不同科室的夜班班次，从交班、抢救到清晨查房，完整呈现夜间医院运转节奏。</p>
+          <span class="status status-live">更新中 · 已上线 12 集</span>
+          <ul class="topic-list">
+            <li>EP.12 儿科夜班的安抚课</li>
+            <li>EP.11 手术室外的等待长椅</li>
+            <li>EP.10 一辆急救车的夜晚</li>
+          </ul>
+        </article>
+
+        <article class="topic-card card">
+          <h3>专题二 · 夜班技能补给站</h3>
+          <p class="topic-desc">面向新入职医护的实用内容合集，包含交接流程、报警判断与自我照护方法。</p>
+          <span class="status status-soon">招募中 · 报名开放</span>
+          <ul class="topic-list">
+            <li>交接清单模板与讲解</li>
+            <li>夜班饮食与补觉方案</li>
+            <li>突发状况沟通话术</li>
+          </ul>
+        </article>
+
+        <article class="topic-card card">
+          <h3>专题三 · 他们为什么留下</h3>
+          <p class="topic-desc">深度访谈夜班医护的职业选择，讨论坚持、成长与陪伴的真实动机。</p>
+          <span class="status status-done">已完结 · 8 期全</span>
+          <ul class="topic-list">
+            <li>从实习到带组的第七年</li>
+            <li>男护士的夜班观察</li>
+            <li>急诊科主任的复盘笔记</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S5 创作者矩阵 ================= -->
+  <section id="creators" class="section" aria-labelledby="creatorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">创作者矩阵</span>
+          <h2 id="creatorTitle">认证医护创作者 · 双列简介</h2>
+        </div>
+        <p class="sec-note">平台认证的原创作者，用专业与真实构筑医生和护士夜班题材的内容生态。</p>
+      </div>
+
+      <div class="creator-grid">
+        <article class="creator-card card">
+          <div class="creator-top">
+            <span class="avatar av1" aria-hidden="true">雪</span>
+            <div>
+              <h3>夜航记录者</h3>
+              <p class="c-field">擅长：急诊纪实 · 人物访谈</p>
+            </div>
+            <button class="op-btn info-btn" type="button" data-author="夜航记录者">作者信息</button>
+          </div>
+          <div class="c-stats"><span>作品 128</span><span>粉丝 42.6 万</span></div>
+          <p class="c-bio">三级医院急诊科医生，夜班十年。用稳定器与一台小型相机记录交接班和抢救间隙，希望让更多人看到夜班医护的真实节奏。作品以长镜头和旁白采访为主，坚持不摆拍、不渲染。</p>
+        </article>
+
+        <article class="creator-card card">
+          <div class="creator-top">
+            <span class="avatar av2" aria-hidden="true">满</span>
+            <div>
+              <h3>白衣小满</h3>
+              <p class="c-field">擅长：护理经验 · 实用技巧</p>
+            </div>
+            <button class="op-btn info-btn" type="button" data-author="白衣小满">作者信息</button>
+          </div>
+          <div class="c-stats"><span>作品 96</span><span>粉丝 31.2 万</span></div>
+          <p class="c-bio">外科病房护士，带教五年。专注夜班巡视路线、交接清单与新人上手方法，擅长把流程拆成可执行步骤。她的视频常配可下载清单，被不少护理院校作为课堂补充材料。</p>
+        </article>
+
+        <article class="creator-card card">
+          <div class="creator-top">
+            <span class="avatar av3" aria-hidden="true">陈</span>
+            <div>
+              <h3>值班老陈</h3>
+              <p class="c-field">擅长：职场日常 · 经验分享</p>
+            </div>
+            <button class="op-btn info-btn" type="button" data-author="值班老陈">作者信息</button>
+          </div>
+          <div class="c-stats"><span>作品 74</span><span>粉丝 18.4 万</span></div>
+          <p class="c-bio">内科主治医师，喜欢用轻松的方式讲夜班里的人情小事。镜头多对准值班室、食堂和走廊，记录同事之间的互相照应。他说把辛苦拍出来不是抱怨，而是想留存这一段共同经历。</p>
+        </article>
+
+        <article class="creator-card card">
+          <div class="creator-top">
+            <span class="avatar av4" aria-hidden="true">岚</span>
+            <div>
+              <h3>慢镜头阿岚</h3>
+              <p class="c-field">擅长：治愈影像 · 城市探索</p>
+            </div>
+            <button class="op-btn info-btn" type="button" data-author="慢镜头阿岚">作者信息</button>
+          </div>
+          <div class="c-stats"><span>作品 63</span><span>粉丝 26.8 万</span></div>
+          <p class="c-bio">独立纪录片导演，与多家医院合作拍摄夜班人文短片。擅长低照度摄影与环境声设计，作品多次入选医疗人文影展。她关注夜班医护的补给、休息与家庭生活，画面克制但有温度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 关键词解析 ================= -->
+  <section id="insight" class="section alt" aria-labelledby="insightTitle">
+    <div class="wrap insight-wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">关键词解析</span>
+          <h2 id="insightTitle">如何理解“医生和护士夜班”这一类内容</h2>
+        </div>
+      </div>
+
+      <div class="insight-body">
+        <h3>夜班不是猎奇题材，而是职业切面</h3>
+        <p>在医影官网的内容体系里，医生和护士夜班始终被当作一个职业切面来处理，而不是靠标题制造想象。夜班意味着值班表被打散，意味着从晚上八点到第二天早上八点，医护要在病房、护理站与抢救室之间不断往返。我们跟踪拍摄的急诊科室，一个夜班平均要处理四十余次呼叫，其中真正进入抢救流程的不足十分之一，其余大量工作是观察、记录、沟通与安抚。正是这些琐碎动作，构成了夜间医疗的真实样貌。平台要求投稿者标注科室、班次与拍摄授权，避免把个体片段包装成全体经验，也让观众知道镜头背后有真实的完整班次在支撑。</p>
+
+        <h3>排班、交接与协作是内容的核心线索</h3>
+        <p>如果只看戏剧性的争分夺秒，很容易忽略夜班真正的技术含量。医生和护士夜班的核心之一，是信息在有限人力下如何准确传递。一次标准交接包含病情变化、用药调整、待复查项目与家属沟通情况，护士往往先完成床旁核对，再由医生补充判断。我们在多支视频里呈现了不同医院的交接方式：有的使用纸质清单逐条勾选，有的在电子病历中设置提醒，有的靠班前十分钟站会统一风险点。这些细节看似平淡，却直接关系到夜间安全。平台因此专门开设了夜班技能补给站专题，把可复用的流程做成清单与短片，供新入职医护下载参考，也希望普通观众理解专业分工的严谨。</p>
+
+        <h3>情绪劳动与团队陪伴值得被看见</h3>
+        <p>夜班医护面对的不只是疾病。凌晨的病房里，家属的焦虑、患者的失眠、突发的情绪波动，都需要有人回应。护士常常是第一个被按下呼叫铃后赶到床边的人，医生则要在有限时间里完成解释与决策。医影的创作者在访谈中反复提到“陪伴”这个词：陪患者熬过一个难熬的夜，也陪同事熬过一次疲惫的班。我们在内容编排上避免把医护塑造成孤胆英雄，而是强调团队协作与相互支持，包括轮岗休息、交接补位与情绪疏导。这种真实、温暖的叙事方式，让医生和护士夜班主题拥有了超越行业之外的共鸣，也让平台的社会责任表达落在具体的人身上。</p>
+
+        <h3>平台如何筛选与呈现夜班影像</h3>
+        <p>医影对夜班题材设有明确的原创与合规标准。所有涉及患者的信息必须做去标识处理，拍摄需取得科室与当事人同意；涉及抢救过程的画面会二次审核，避免过度呈现。平台还建立了创作者认证机制，只有通过执业资质核验的医护作者，才能在专题页获得认证标识。内容排序上，我们更看重信息密度与拍摄伦理，而不是单纯的点击。官网每月发布夜班题材精选，配合创作者访谈与行业观察，让优质内容获得更长的生命周期。对观众而言，这意味着点开的每一条视频，都经过专业与伦理的双重把关；对创作者而言，这是持续运营、值得信赖的内容生态基础。</p>
+      </div>
+
+      <div class="insight-facts">
+        <div class="fact"><b>12 小时</b><span>标准夜班时长参考</span></div>
+        <div class="fact"><b>37 位</b><span>单班次平均沟通患者数</span></div>
+        <div class="fact"><b>3 轮</b><span>平台内容合规审核</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S6 用户评价 ================= -->
+  <section id="voices" class="section" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">社区口碑</span>
+          <h2 id="voiceTitle">来自医护与观众的短评摘录</h2>
+        </div>
+        <p class="sec-note">按评分摘要与短评列表组合展示，真实反馈帮助平台持续优化夜班题材内容。</p>
+      </div>
+
+      <div class="score-bar card">
+        <div class="score-main"><b>4.8</b><span>/ 5.0 综合评分</span></div>
+        <div class="score-bars">
+          <div class="bar-row"><span>真实感</span><i style="--w:96%"></i><em>96%</em></div>
+          <div class="bar-row"><span>专业性</span><i style="--w:93%"></i><em>93%</em></div>
+          <div class="bar-row"><span>画面品质</span><i style="--w:90%"></i><em>90%</em></div>
+        </div>
+        <div class="score-total">共 2,386 条有效评价</div>
+      </div>
+
+      <div class="comment-grid">
+        <article class="comment card" id="c1">
+          <p class="c-text">“看完《凌晨三点的急诊走廊》，第一次知道交班要核对这么多项。作为患者家属，心里踏实了很多。”</p>
+          <div class="c-foot"><span>观众 · 林女士</span><span>2026.11.28</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“同为夜班护士，看到监护仪那段差点落泪。终于有人把我们说不出口的疲惫拍出来了，而且没有刻意煽情。”</p>
+          <div class="c-foot"><span>认证用户 · 小鹿护士</span><span>2026.11.26</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“清单模板太实用了，已经打印贴在护理站。希望后面能出一版儿科专用的交接表。”</p>
+          <div class="c-foot"><span>认证用户 · 阿哲</span><span>2026.11.24</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“画面干净，低照度拍得很稳，环境声也保留了。作为影像从业者，很认可这种克制。”</p>
+          <div class="c-foot"><span>观众 · 摄影师老周</span><span>2026.11.21</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“建议增加基层医院的夜班内容，我们那边人更少、班更长，情况很不一样。”</p>
+          <div class="c-foot"><span>认证用户 · 乡医小吴</span><span>2026.11.19</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“孩子看完问我为什么医生晚上不睡觉，我们聊了很久。这种内容比说教有用。”</p>
+          <div class="c-foot"><span>观众 · 豆豆妈</span><span>2026.11.16</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“投稿流程很顺，审核也给了具体修改意见，不是一句话打回。愿意继续在这个平台更新。”</p>
+          <div class="c-foot"><span>认证用户 · 晨间记录</span><span>2026.11.12</span></div>
+        </article>
+        <article class="comment card">
+          <p class="c-text">“唯一小建议：能不能给长视频加章节标记，值班间隙看一半，下次不好找位置。”</p>
+          <div class="c-foot"><span>观众 · 夜跑者K</span><span>2026.11.08</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S7 辅助区：动态 / 合作 / FAQ / 投稿 ================= -->
+  <section id="help" class="section alt" aria-labelledby="helpTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">官方服务</span>
+          <h2 id="helpTitle">企业动态 · 合作伙伴 · 帮助与投稿</h2>
+        </div>
+      </div>
+
+      <div class="help-grid">
+        <div class="help-col">
+          <h3 class="block-title">企业动态</h3>
+          <ul class="news-list">
+            <li><span class="date">11.29</span><div><b>夜班题材创作扶持计划第二期开放报名</b><p>提供拍摄设备借用与后期指导，面向在职医护创作者。</p></div></li>
+            <li><span class="date">11.22</span><div><b>官网新增 4K 高清上传与批量下载能力</b><p>创作者后台上线素材管理面板，支持多版本导出。</p></div></li>
+            <li><span class="date">11.15</span><div><b>与三家区域医疗中心达成内容合作</b><p>共同推进医护人文影像的采集与公益展映。</p></div></li>
+          </ul>
+
+          <h3 class="block-title">合作品牌</h3>
+          <div class="partner-row">
+            <span>安和医疗中心</span><span>城南护理学院</span><span>晨光健康</span><span>夜航公益基金</span>
+          </div>
+        </div>
+
+        <div class="help-col">
+          <h3 class="block-title">常见问题</h3>
+          <details class="faq" open>
+            <summary>投稿夜班题材需要什么授权？</summary>
+            <p>需取得科室负责人与出镜当事人同意，涉及患者画面须完成去标识处理，平台会提供标准授权模板下载。</p>
+          </details>
+          <details class="faq">
+            <summary>视频审核一般需要多久？</summary>
+            <p>常规作品 3 个工作日内完成初审，涉及抢救场景的内容会进入二次专业审核，最长 7 个工作日。</p>
+          </details>
+          <details class="faq">
+            <summary>可以在平台下载素材或清单模板吗？</summary>
+            <p>官方清单、交接表与拍摄规范可在对应视频页面下载，仅限个人学习与科室内部使用。</p>
+          </details>
+          <details class="faq">
+            <summary>如何成为认证医护创作者？</summary>
+            <p>提交执业资质证明并通过内容试稿，认证后可获得专题推荐位与创作扶持资源。</p>
+          </details>
+          <details class="faq">
+            <summary>专题「夜班十二小时」如何参与？</summary>
+            <p>在投稿入口选择该专题并附上班次说明，入选作品会获得官方联合署名与展映机会。</p>
+          </details>
+        </div>
+
+        <div class="help-col submit-col">
+          <h3 class="block-title">联系与投稿</h3>
+          <p class="submit-text">无论你是夜班一线的医护，还是长期关注医疗议题的影像创作者，都欢迎把真实记录交给医影官网。我们提供选题沟通、拍摄规范与后期支持，让每一份值得信赖的记录被更多人看见。</p>
+          <button class="btn btn-primary" type="button" id="openSubmit2">我要投稿</button>
+          <button class="btn btn-line" type="button" id="openReport">反馈与举报</button>
+          <p class="contact-line">合作邮箱：partner@yiy-ing.example　内容热线：400-000-0000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <div class="logo" style="color:#fff">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 4v16M4 12h16" stroke="#5fe3b0" stroke-width="3.4" stroke-linecap="round"/></svg>
+        </span>
+        <span>医影 YIYING<small style="color:#9fc4dd">医学人文影像官网</small></span>
+      </div>
+      <p>医影官方网站 · 版权所有 · 持续运营中。专注于医生和护士夜班等医疗人文题材的原创高清影像，坚持正版、专业与用户至上，与创作者共同成长。</p>
+    </div>
+    <div class="foot-links">
+      <div>
+        <h4>内容</h4>
+        <a href="#featured">焦点内容</a>
+        <a href="#topic">专题企划</a>
+        <a href="#creators">创作者矩阵</a>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <a href="#help">投稿入口</a>
+        <a href="#help">常见问题</a>
+        <a href="#voices">用户评价</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#insight">关键词解析</a>
+        <a href="#help">企业动态</a>
+        <a href="#help">合作品牌</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 医影（示例）文化传播有限公司　备案号：示例备 00000000 号</span>
+    <span>本站内容为原创演示示例，品牌与人物均为虚构</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<style>
+/* ===== 首屏 ===== */
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:40px;align-items:center;padding:8px 0 44px}
+.eyebrow{
+  display:inline-block;font-size:12.5px;letter-spacing:2px;color:var(--accent2);
+  background:rgba(47,185,138,.1);border:1px solid rgba(47,185,138,.28);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;font-weight:600;
+}
+.hero-copy h1{font-size:clamp(34px,5vw,58px);color:var(--deep);letter-spacing:1px}
+.hero-lead{margin-top:16px;font-size:16.5px;color:#26445c}
+.hero-intro{margin-top:12px;font-size:14.5px;color:var(--muted)}
+.hero-stats{display:flex;gap:26px;margin:24px 0 26px;flex-wrap:wrap}
+.stat b{display:block;font-size:26px;color:var(--accent2);font-variant-numeric:tabular-nums}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero-visual{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-visual img{width:100%;height:auto;aspect-ratio:800/560;object-fit:cover}
+.hero-cap{
+  position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;
+  gap:10px;padding:12px 16px;font-size:12px;color:#dfeaf3;
+  background:linear-gradient(transparent,rgba(6,18,28,.85));
+}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:26px}}
+
+/* ===== 区块通用 ===== */
+.section{padding:58px 0;scroll-margin-top:var(--sticky)}
+.section.alt{background:var(--white)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.kicker{font-size:12.5px;letter-spacing:3px;color:var(--accent2);font-weight:700}
+.sec-head h2{font-size:clamp(22px,3vw,30px);color:var(--deep);margin-top:6px}
+.sec-note{max-width:420px;font-size:13.5px;color:var(--muted)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.section.alt .card{background:var(--paper)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#a9c7da}
+
+/* ===== 焦点内容 ===== */
+.feat-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px}
+.feat-main .cover{position:relative;overflow:hidden}
+.feat-main .cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.play-badge{position:absolute;left:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.dur{position:absolute;right:14px;bottom:16px;background:rgba(6,18,28,.78);color:#fff;font-size:12px;padding:2px 8px;border-radius:6px}
+.card-body{padding:18px 20px 20px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tags span{font-size:11.5px;color:var(--deep2);background:var(--sky);border-radius:6px;padding:2px 8px}
+.card-body h3{font-size:20px;color:var(--deep)}
+.card-body p{margin-top:10px;font-size:14px;color:#3d566a}
+.meta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.op-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.op-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--deep);transition:.2s;
+}
+.op-btn:hover{border-color:var(--accent2);color:var(--accent2)}
+.op-btn .ico{color:#c9556f}
+.fav-btn[aria-pressed="true"]{background:rgba(95,227,176,.18);border-color:var(--accent2);color:var(--accent2)}
+.fav-btn[aria-pressed="true"] .ico{color:var(--accent2)}
+.feat-side{display:flex;flex-direction:column;gap:18px}
+.mini-card{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:12px}
+.mini-thumb img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px}
+.mini-card h3{font-size:15.5px;color:var(--deep)}
+.mini-card p{font-size:13px;color:var(--muted);margin-top:6px}
+.list-title{font-size:17px;color:var(--deep);margin:36px 0 14px}
+.video-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.video-item{display:flex;align-items:center;gap:16px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 18px;transition:.2s}
+.video-item:hover{border-color:#a9c7da;box-shadow:var(--shadow)}
+.section.alt .video-item{background:var(--paper)}
+.v-index{font-size:20px;font-weight:800;color:#bdd2df;flex:none;font-variant-numeric:tabular-nums}
+.v-body{flex:1;min-width:0}
+.v-body h4{font-size:15.5px;color:var(--deep)}
+.v-body p{font-size:13px;color:var(--muted);margin-top:4px}
+.v-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--accent2)}
+.v-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:none}
+.v-num{font-size:12px;color:var(--muted)}
+@media(max-width:900px){
+  .feat-grid{grid-template-columns:1fr}
+  .mini-card{grid-template-columns:96px 1fr}
+  .video-item{flex-wrap:wrap}
+  .v-side{flex-direction:row;align-items:center;width:100%}
+}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-card{padding:22px}
+.topic-card h3{font-size:17.5px;color:var(--deep)}
+.topic-desc{font-size:13.5px;color:var(--muted);margin-top:10px}
+.status{display:inline-block;margin-top:14px;font-size:12px;padding:3px 10px;border-radius:999px;font-weight:600}
+.status-live{background:rgba(95,227,176,.18);color:#137a5c}
+.status-soon{background:rgba(255,212,121,.25);color:#8a6414}
+.status-done{background:var(--sky);color:var(--deep2)}
+.topic-list{margin:14px 0 0;padding-left:18px;font-size:13.5px;color:#3d566a}
+.topic-list li{margin:6px 0}
+@media(max-width:900px){.topic-grid{grid-template-columns:1fr}}
+
+/* ===== 创作者 ===== */
+.creator-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.creator-card{padding:20px}
+.creator-top{display:flex;align-items:center;gap:12px}
+.creator-top h3{font-size:16px;color:var(--deep)}
+.c-field{font-size:12.5px;color:var(--muted)}
+.creator-top .info-btn{margin-left:auto}
+.avatar{
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none;
+  font-weight:700;font-size:18px;color:#062a1f;
+}
+.av1{background:linear-gradient(135deg,#5fe3b0,#2fb98a)}
+.av2{background:linear-gradient(135deg,#9fd4ff,#5f9fd0);color:#0b2334}
+.av3{background:linear-gradient(135deg,#ffd479,#e0a93f);color:#3a2a05}
+.av4{background:linear-gradient(135deg,#e3b8ff,#a77fd0);color:#2a0e3c}
+.c-stats{display:flex;gap:16px;margin:14px 0 10px;font-size:12.5px;color:var(--accent2);font-weight:600}
+.c-bio{font-size:13.5px;color:#3d566a}
+@media(max-width:760px){.creator-grid{grid-template-columns:1fr}}
+
+/* ===== 关键词解析 ===== */
+.insight-wrap{max-width:980px}
+.insight-body h3{font-size:17px;color:var(--deep);margin:22px 0 8px}
+.insight-body h3:first-child{margin-top:0}
+.insight-body p{font-size:14.5px;color:#334d61;text-align:justify}
+.insight-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.fact{background:var(--deep);color:#dfeaf3;border-radius:12px;padding:16px 18px}
+.fact b{display:block;font-size:22px;color:var(--accent)}
+.fact span{font-size:12.5px;color:#a9c7da}
+@media(max-width:640px){.insight-facts{grid-template-columns:1fr}}
+
+/* ===== 评价 ===== */
+.score-bar{display:flex;align-items:center;gap:28px;padding:20px 24px;flex-wrap:wrap;margin-bottom:20px}
+.score-main b{font-size:36px;color:var(--deep)}
+.score-main span{font-size:12.5px;color:var(--muted);margin-left:6px}
+.score-bars{flex:1;min-width:240px;display:flex;flex-direction:column;gap:8px}
+.bar-row{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.bar-row span{width:62px;flex:none}
+.bar-row i{flex:1;height:8px;border-radius:99px;background:var(--line);position:relative;display:block}
+.bar-row i::after{content:"";position:absolute;inset:0;width:var(--w);background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:99px}
+.bar-row em{font-style:normal;width:38px;text-align:right;flex:none}
+.score-total{font-size:12.5px;color:var(--muted)}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{padding:18px 20px}
+.c-text{font-size:14px;color:#334d61}
+.c-foot{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:12px;color:var(--muted)}
+@media(max-width:760px){.comment-grid{grid-template-columns:1fr}}
+
+/* ===== 辅助区 ===== */
+.help-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.block-title{font-size:16px;color:var(--deep);margin:0 0 14px;padding-left:10px;border-left:3px solid var(--accent2)}
+.news-list{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-direction:column;gap:14px}
+.news-list li{display:flex;gap:12px}
+.news-list .date{flex:none;font-size:12px;font-weight:700;color:var(--accent2);background:rgba(47,185,138,.1);border-radius:6px;padding:2px 7px;height:fit-content}
+.news-list b{font-size:13.5px;color:var(--deep);display:block}
+.news-list p{font-size:12.5px;color:var(--muted);margin-top:3px}
+.partner-row{display:flex;flex-wrap:wrap;gap:8px}
+.partner-row span{font-size:12.5px;color:var(--deep2);background:var(--white);border:1px solid var(--line);border-radius:8px;padding:6px 11px}
+.faq{border-bottom:1px solid var(--line);padding:8px 0}
+.faq summary{font-size:13.8px;font-weight:600;color:var(--deep);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;padding:6px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent2);font-weight:700;flex:none}
+.faq[open] summary::after{content:"−"}
+.faq p{font-size:13px;color:var(--muted);padding:2px 0 10px}
+.submit-col .submit-text{font-size:13.5px;color:#334d61;margin-bottom:16px}
+.submit-col .btn{margin-right:8px;margin-bottom:10px}
+.contact-line{font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:900px){.help-grid{grid-template-columns:1fr}}
+
+/* ===== 页脚 ===== */
+.site-foot{background:var(--ink);color:#b9cedd;padding:44px 0 20px;margin-top:0}
+.foot-inner{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:36px}
+.foot-brand p{font-size:13px;margin-top:14px;max-width:520px;color:#8fadc2}
+.foot-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.foot-links h4{font-size:13.5px;color:#fff;margin:0 0 10px}
+.foot-links a{display:block;font-size:13px;color:#9fc4dd;margin:6px 0}
+.foot-links a:hover{color:var(--accent)}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:16px;font-size:12px;color:#7d9db3}
+@media(max-width:760px){.foot-inner{grid-template-columns:1fr}.foot-links{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== 交互组件 ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--deep);color:var(--accent);font-size:20px;font-weight:700;
+  box-shadow:0 10px 24px rgba(18,48,74,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--deep2)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0a1520;color:#eaf6ff;font-size:13.5px;padding:10px 20px;border-radius:10px;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:88vw;text-align:center;
+  border:1px solid rgba(95,227,176,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(6,18,28,.6);display:none;align-items:center;justify-content:center;
+  padding:20px;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:var(--white);border-radius:16px;max-width:480px;width:100%;padding:26px 24px;position:relative;
+  max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-box h3{font-size:18px;color:var(--deep);margin-bottom:12px}
+.modal-box p{font-size:13.8px;color:#334d61;margin:8px 0}
+.modal-close{
+  position:absolute;right:14px;top:10px;border:none;background:transparent;font-size:24px;color:var(--muted);line-height:1;
+}
+.modal-close:hover{color:var(--deep)}
+@media(max-width:520px){.hero-stats{gap:18px}.stat b{font-size:22px}}
+</style>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  function doSearch(){
+    var kw = (input.value || '').trim();
+    if(!kw){
+      hint.textContent = '请输入关键词，例如：夜班、交接、急诊、补觉';
+      return;
+    }
+    var total = document.querySelectorAll('.video-item, .mini-card, .feat-main').length;
+    hint.textContent = '已为你筛选与「' + kw + '」相关的内容，共匹配约 ' + total + ' 条夜班题材条目，可在下方焦点内容与视频列表中查看。';
+    showToast('搜索已应用：' + kw);
+  }
+  btn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(b){
+    var base = parseInt(b.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    var numEl = b.querySelector('.num');
+    function render(){
+      var v = liked ? base + 1 : base;
+      numEl.textContent = v.toLocaleString('en-US');
+      b.style.borderColor = liked ? 'var(--accent2)' : '';
+      b.style.color = liked ? 'var(--accent2)' : '';
+    }
+    render();
+    b.addEventListener('click', function(){
+      liked = !liked;
+      render();
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var on = b.getAttribute('aria-pressed') === 'true';
+      b.setAttribute('aria-pressed', on ? 'false' : 'true');
+      b.querySelector('.ico').textContent = on ? '☆' : '★';
+      showToast(on ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var title = b.getAttribute('data-title') || '医影夜班视频';
+      var text = '医影官网 · ' + title;
+      function fallback(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('链接已复制：' + title);
+        }catch(err){
+          showToast('复制失败，请手动选择内容');
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制：' + title);
+        }).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 评论查看 */
+  document.querySelectorAll('.cmt-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.getAttribute('data-target');
+      var card = t ? document.getElementById(t) : null;
+      var text = card ? card.querySelector('.c-text').textContent : '暂无精选评论';
+      openModal('精选评论', '<p>' + text + '</p><p style="color:var(--muted);font-size:12.5px">更多评价可在「社区口碑」区查看。</p>');
+    });
+  });
+
+  /* 作者信息 */
+  var authorMap = {
+    '夜航记录者': ['急诊科医生 · 认证创作者','作品 128 · 粉丝 42.6 万','十年急诊夜班经验，擅长长时间跟拍与访谈。坚持不摆拍、不渲染，用真实班次还原夜间医院。'],
+    '白衣小满': ['外科病房护士 · 认证创作者','作品 96 · 粉丝 31.2 万','带教五年，专注交接清单与新人上手方法，作品多附可下载模板，被护理院校作为补充材料。'],
+    '值班老陈': ['内科主治医师 · 认证创作者','作品 74 · 粉丝 18.4 万','用轻松的方式记录值班室与食堂里的同事日常，讲述夜班中的人情与互相照应。'],
+    '慢镜头阿岚': ['独立纪录片导演 · 认证创作者','作品 63 · 粉丝 26.8 万','与多家医院合作拍摄夜班人文短片，擅长低照度摄影与环境声设计，关注休息与家庭生活。']
+  };
+  document.querySelectorAll('.info-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.getAttribute('data-author');
+      var info = authorMap[name] || ['认证创作者','',''];
+      openModal(name, '<p><b>' + info[0] + '</b></p><p>' + info[1] + '</p><p>' + info[2] + '</p>');
+    });
+  });
+
+  /* 投稿 */
+  function submitDialog(){
+    openModal('投稿报名', 
+      '<p>夜班题材长期征稿，欢迎在职医护与影像创作者参与。</p>' +
+      '<p>1. 准备作品说明与班次信息；<br>2. 附上科室与当事人授权材料；<br>3. 通过审核后安排上线与专题推荐。</p>' +
+      '<p style="color:var(--muted);font-size:12.5px">合作邮箱：partner@yiy-ing.example</p>');
+  }
+  var s1 = document.getElementById('openSubmit1');
+  var s2 = document.getElementById('openSubmit2');
+  if(s1) s1.addEventListener('click', submitDialog);
+  if(s2) s2.addEventListener('click', submitDialog);
+
+  /* 反馈举报 */
+  var rep = document.getElementById('openReport');
+  if(rep){
+    rep.addEventListener('click', function(){
+      openModal('反馈与举报', 
+        '<p>如发现内容存在信息失实、隐私泄露或版权问题，请通过以下方式反馈：</p>' +
+        '<p>内容热线：400-000-0000<br>合作邮箱：partner@yiy-ing.example</p>' +
+        '<p style="color:var(--muted);font-size:12.5px">我们会在 3 个工作日内完成核查并回复处理结果。</p>');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function animateNumbers(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = null;
+      var dur = 1300;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var v = Math.floor(target * eased);
+        el.textContent = v.toLocaleString('en-US');
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = target.toLocaleString('en-US');
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ animateNumbers(); io.disconnect(); } });
+    }, {threshold:.3});
+    var statsEl = document.querySelector('.hero-stats');
+    if(statsEl) io.observe(statsEl);
+  }else{
+    animateNumbers();
+  }
+
+  /* ---------- 公告条轻微轮播 ---------- */
+  var notice = document.getElementById('noticeTrack');
+  var notices = [
+    '<b>新增</b>《凌晨三点的急诊走廊》第 4 集上线 · <b>专题</b>「夜班十二小时」开放报名 · <b>更新</b> 创作者后台支持 4K 高清上传与批量下载',
+    '<b>官方发布</b> 夜班题材创作扶持计划第二期开放报名 · <b>新增</b> 交接清单模板下载 · <b>上线</b> 医护认证创作者专属标识'
+  ];
+  var nIdx = 0;
+  setInterval(function(){
+    nIdx = (nIdx + 1) % notices.length;
+    notice.style.opacity = '0';
+    setTimeout(function(){
+      notice.innerHTML = notices[nIdx];
+      notice.style.opacity = '1';
+    }, 260);
+  }, 6500);
+  notice.style.transition = 'opacity .28s';
+
+})();
+</script>
+</body>
+  </html>
